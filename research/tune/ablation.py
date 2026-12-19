@@ -201,7 +201,7 @@ def main():
     pc = lambda v: "–" if v != v else f"{100 * v:.0f}%"  # noqa: E731
     lines = ["| Variant | Lecture+exam: FA / focused | caught | ROC-AUC | Held-out: FA / focused | caught | ROC-AUC | "
              "Lecture % | Exam % | clip_4 recall | precision | FA attentive | FA writing | events missed |",
-             "|" + "---|" * 15]
+             "|" + "---|" * 14]
     for name, v1, c5, lec, ex, st in rows:
         lines.append(f"| {name} | {v1['fa']} / {v1['neg']} | {v1['tp']} / {v1['pos']} | {v1['auc']:.3f} | "
                      f"{c5['fa']} / {c5['neg']} | {c5['tp']} / {c5['pos']} | {c5['auc']:.3f} | {lec:.1f} | {ex:.1f} | "
